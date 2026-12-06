@@ -26,3 +26,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Okoth76&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Okoth76/Okoth76/output/github-snake-dark.svg" />
+  <img alt="snake animation" src="https://raw.githubusercontent.com/Okoth76/Okoth76/output/github-snake.svg" />
+</picture>
